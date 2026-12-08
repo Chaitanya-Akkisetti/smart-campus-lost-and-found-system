@@ -1,0 +1,21 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Smart Campus",
+            "type": "process",
+            "command": "C:\\Users\\chait\\OneDrive\\Desktop\\VS Code\\Java project\\apache-maven-3.10.2\\bin\\mvn.cmd",
+            "args": [
+                "-f",
+                "C:\\Users\\chait\\OneDrive\\Desktop\\VS Code\\Java project\\SmartCampusLostFound_VSCode_Project\\SmartCampusLostFound\\pom.xml",
+                "javafx:run"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
